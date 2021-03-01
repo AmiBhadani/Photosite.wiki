@@ -1,13 +1,9 @@
-1.	Introduction and purpose 
-a.	Introduction
-b.	Youtube link
-2.	Demonstration of application working
-a.	Create RoR application –
-b.	 add S3 bucket and dockerfile in app
-c.	Dockerizing ruby on rail application
-d.	Create EC2 instance and connect server and install docker and run your app in server
-3.	Discussing of anything not working
-4.	[Special issues](https://github.com/AmiBhadani/Photosite/wiki/Special-issues)
+
+# Deploy a sample Photosite Application using Ruby on rails to AWS EC2 instance via Docker
+* Introduction and purpose 
+* Demonstration of application working
+* Discussing of anything not working
+* [Special issues](https://github.com/AmiBhadani/Photosite/wiki/Special-issues)
 
 1.	Introduction and purpose
 a.	Introduction- This is a simple photo sharing application using Ruby on rail. User can view the photo and comment on that photo by clicking on user name. This application is deployed to AWS EC2 instance using docker container.
