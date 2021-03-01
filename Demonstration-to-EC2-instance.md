@@ -1,4 +1,4 @@
-## Demonstration to  EC2 instance
+### Steps to create EC2 instance and deploy application on server
 * Open amazon AWS EC2 console.
 * Click on launch instance.
 * Select an Amazon Machine Image (AMI), ubuntu 20.04 .
