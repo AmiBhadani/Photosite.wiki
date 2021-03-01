@@ -1,7 +1,7 @@
 
 All the data used in this application is stored in Sqlite database except photos. Photos are stored in S3 bucket. We can access photos that are stored in s3 bucket using public link in code.
-## AWS S3 bucket service to store photo files.
-Here are steps to create s3 bucket and use generated link.
+ 
+**Here are steps to create s3 bucket and use generated link.**
 * Create S3 bucket and give name.
 * ![createbucketname]()
 * Upload file on created bucket- once bucket is created, upload photos by clicking on upload file.
