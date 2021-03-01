@@ -3,6 +3,7 @@
 * Introduction and purpose 
 * Demonstration of application working
     * [Demonstration of photosite application and AWS S3 bucket service to store photo file](https://github.com/AmiBhadani/Photosite/wiki/Demonstration-of-photosite-application-and-AWS-S3-bucket-service-to-store-photo-file)
+    * Dockerize Photosite application
 * Discussing of anything not working
 * [Special issues](https://github.com/AmiBhadani/Photosite/wiki/Special-issues)
 
@@ -10,19 +11,7 @@
 a.	Introduction- This is a simple photo sharing application using Ruby on rail. User can view the photo and comment on that photo by clicking on user name. This application is deployed to AWS EC2 instance using docker container.
 b.	Using docker it is easy to run your application on any machine which has docker installed.
 c.	Youtube link
-2.	Demonstration of application working
-a.	All the data used in this application is stored in Sqlite database except photos. Photos are stored in S3 bucket. We can access photos that are stored in s3 bucket using public link in code.
-b.	Link->AWS S3 bucket service to store photo files.
-Here are steps to create s3 bucket and use generated link.
-1.	Create S3 bucket and give name.
-![createbucketname]()
-2.	Upload file on created bucket- once bucket is created, upload photos by clicking on upload file.
-3.	Give permission – under the permission tab of bucket (click on bucket name and it will show tabs) generate policy for bucket. So we can use it public.
-4.	Get the public link of an image in s3 bucket- click on image
-Under overview tab copy object URL.
-Check if link is working fine in new tab of browser.
-Use this link in html.erb file of RoR application.
-
+	
 c.	Dockerize Photosite application
 i.	Once the Docker is installed and running successfully in your machine, Create a docker file.
 ii.	A Dockerfile is a way to describe a docker image that contains all the commands that you would need to install the programs and libraries.
