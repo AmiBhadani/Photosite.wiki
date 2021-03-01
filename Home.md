@@ -5,7 +5,7 @@
     * [Demonstration of photosite application and AWS S3 bucket service to store photo file](https://github.com/AmiBhadani/Photosite/wiki/Demonstration-of-photosite-application-and-AWS-S3-bucket-service-to-store-photo-file)
     * [Dockerize photosite application](https://github.com/AmiBhadani/Photosite/wiki/Dockerize-Photosite-application)
     * [Demonstration to EC2 instance](https://github.com/AmiBhadani/Photosite/wiki/Demonstration-to-EC2-instance)
-* Discussing of anything not working
+* [Discussion of anything not working](https://github.com/AmiBhadani/Photosite/wiki/Discussion-of-anything-not-working)
 * [Special issues](https://github.com/AmiBhadani/Photosite/wiki/Special-issues)
 
 1.	Introduction and purpose
