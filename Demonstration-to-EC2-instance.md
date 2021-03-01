@@ -15,6 +15,6 @@
 * In AWS console select instance and assign elastic IP by following steps:
 * Open putty and enter Host ip address and select SSH from left side panel, than select "auth" and browse to add the private key.
 * Now you should be connected to server and access it.
-* Now install docker in your server(ubuntu)-link to docker.com
+* Now install docker in your server(ubuntu)- [steps to install docker in ubuntu](https://docs.docker.com/engine/install/ubuntu/)
 * On server run docker container from docker repository using command $ sudo docker run -it -p 3000:3000 abhadani/photosite
 * link to website running perfect!
