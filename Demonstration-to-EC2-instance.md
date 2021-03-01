@@ -13,6 +13,7 @@
 * Install putty on local machine.
 * In putty-gen, generate private key for downloaded *.pem file and save it.
 * In AWS console select instance and assign elastic IP by following steps:
+* In AWS console set security group as below:
 * Open putty and enter Host ip address and select SSH from left side panel, than select "auth" and browse to add the private key.
 * Now you should be connected to server and access it.
 * Now install docker in your server(ubuntu)- [steps to install docker in ubuntu](https://docs.docker.com/engine/install/ubuntu/)
