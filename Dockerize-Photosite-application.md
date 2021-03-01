@@ -1,4 +1,4 @@
-## Dockerize Photosite application
+**Steps to create Docker container.**
 * Once the Docker is installed and running successfully, create a docker file.
 * A Dockerfile is a way to describe a docker image that contains all the commands that is required to install the programs and libraries.
 * Dockerfile creates a basic image, and it contains commands to install all the dependencies required to run the application successfully.
