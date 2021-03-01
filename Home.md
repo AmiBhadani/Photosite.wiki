@@ -2,7 +2,7 @@
 # Deploy a sample Photosite Application using Ruby on rails to AWS EC2 instance via Docker
 * Introduction and purpose 
 * Demonstration of application working
-* Demonstration of photosite application and AWS S3 bucket service to store photo files.
+[Demonstration of photosite application and AWS S3 bucket service to store photo file](https://github.com/AmiBhadani/Photosite/wiki/Demonstration-of-photosite-application-and-AWS-S3-bucket-service-to-store-photo-file)
 * Discussing of anything not working
 * [Special issues](https://github.com/AmiBhadani/Photosite/wiki/Special-issues)
 
