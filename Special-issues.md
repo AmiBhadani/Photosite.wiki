@@ -1,4 +1,4 @@
-# Special issues
+
 ## what happens when an instance stops running?
 ### Answer:
 when you stop instance or shut down your data is lost. Solution for this is create image(Amazon machine image -AMI) of that instance at this stage.It will freeze your data and save it to amazon S3 bucket as an AMI. When we run this image it will give us same instance with same configuration and data.
