@@ -3,20 +3,21 @@ All the data used in this application is stored in Sqlite database except photos
  
 **Here are steps to create s3 bucket and use generated link.**
 * Create S3 bucket and give name.
- ![create s3 bucket](https://github.com/AmiBhadani/Photosite/blob/main/screenShots/1.2s3.png)
+   ![create s3 bucket](https://github.com/AmiBhadani/Photosite/blob/main/screenShots/1.2s3.png)
 
- Give name
- ![give name](https://github.com/AmiBhadani/Photosite/blob/main/screenShots/2s3bucket%20name.png)
+ Give name.
+   ![give name](https://github.com/AmiBhadani/Photosite/blob/main/screenShots/2s3bucket%20name.png)
 
- ![bucket list](https://github.com/AmiBhadani/Photosite/blob/main/screenShots/4s3bucketlist.png)
+ S3 bucket list in AWS console.
+   ![bucket list](https://github.com/AmiBhadani/Photosite/blob/main/screenShots/4s3bucketlist.png)
 
 * Upload file on created bucket- once bucket is created, upload photos by clicking on upload file.
 
- ![upload file](https://github.com/AmiBhadani/Photosite/blob/main/screenShots/5s3upload%20pic.png)
+   ![upload file](https://github.com/AmiBhadani/Photosite/blob/main/screenShots/5s3upload%20pic.png)
  
- ![add file](https://github.com/AmiBhadani/Photosite/blob/main/screenShots/6s3upload%20pic1.png)
+   ![add file](https://github.com/AmiBhadani/Photosite/blob/main/screenShots/6s3upload%20pic1.png)
 
- ![uploaded list](https://github.com/AmiBhadani/Photosite/blob/main/screenShots/7s3uploaded%20pic.png)
+   ![uploaded list](https://github.com/AmiBhadani/Photosite/blob/main/screenShots/7s3uploaded%20pic.png)
 
 
 * Give permission – under the permission tab of bucket (click on bucket name and it will show tabs) generate policy for bucket. So we can use it public.
