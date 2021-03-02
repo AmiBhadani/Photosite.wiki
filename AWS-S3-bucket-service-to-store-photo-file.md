@@ -5,10 +5,10 @@ All the data used in this application is stored in Sqlite database except photos
 * Create S3 bucket and give name.
    ![create s3 bucket](https://github.com/AmiBhadani/Photosite/blob/main/screenShots/1.2s3.png)
 
- Give name.
+ * Give name.
    ![give name](https://github.com/AmiBhadani/Photosite/blob/main/screenShots/2s3bucket%20name.png)
 
- S3 bucket list in AWS console.
+ * S3 bucket list in AWS console.
    ![bucket list](https://github.com/AmiBhadani/Photosite/blob/main/screenShots/4s3bucketlist.png)
 
 * Upload file on created bucket- once bucket is created, upload photos by clicking on upload file.
@@ -26,7 +26,7 @@ All the data used in this application is stored in Sqlite database except photos
 
  ![block access](https://github.com/AmiBhadani/Photosite/blob/main/screenShots/11s3deselectblock%20access.png)
 
- Generate bucket policy
+ * Generate bucket policy
 
  ![edit bucket policy](https://github.com/AmiBhadani/Photosite/blob/main/screenShots/13s3edit%20bucket%20policy.png)
 
